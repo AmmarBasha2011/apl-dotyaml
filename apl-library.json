@@ -1,20 +1,20 @@
 {
-  "name": "dotyaml",
-  "package": "dotyaml",
-  "version": "1.0.0",
-  "title": "مكتبة dotyaml — مكتبة dotyaml للغة APL للغة APL",
-  "description": "مكتبة dotyaml للغة APL. كلمات عربية للغة APL تلف حزمة dotyaml.",
-  "entry": "dotyaml_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dotyaml"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dotyaml"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dotyaml"
+ "name": "dotyaml",
+ "package": "dotyaml",
+ "version": "1.0.0",
+ "title": "مكتبة dotyaml للغة APL",
+ "description": "مكتبة dotyaml للغة APL. كلمات عربية للغة APL تلف حزمة dotyaml.",
+ "entry": "dotyaml_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dotyaml"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dotyaml"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dotyaml"
 }
